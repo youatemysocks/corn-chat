@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>corny corn corn chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img id="logo" src="https://i1.sndcdn.com/avatars-000551092194-3vr5jy-t240x240.jpg" alt="CornChat Logo">
+        <h1>CornChat</h1>
+        <div id="user-info">
+            <span id="current-username">Guest</span>
+            <button id="logout-button" style="display:none;">Logout</button>
+            <button id="notifications-button">
+                🔔 <span id="notification-count" class="badge">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div id="auth-view">
+            <h2>Login or Register</h2>
+            <input type="text" id="auth-username" placeholder="Username" required>
+            <input type="password" id="auth-password" placeholder="Password" required>
+            <button id="login-button">Login</button>
+            <button id="register-button">Register</button>
+            <p id="auth-message"></p>
+        </div>
+
+        <div id="chat-view" style="display:none;">
+            <aside id="sidebar">
+                <h3>Rooms</h3>
+                <ul id="room-list">
+                    <li data-room="public" class="active"># Public Chat</li>
+                </ul>
+                <button id="create-room-button">Create Private Room</button>
+
+                <h3>Invitations</h3>
+                <ul id="invitations-list">
+                    </ul>
+            </aside>
+
+            <section id="chat-container">
+                <div id="chat-header">
+                    <h2># Public Chat</h2>
+                    <button id="invite-user-button">Invite User</button>
+                </div>
+
+                <div id="messages-container">
+                    </div>
+
+                <div id="message-input-area">
+                    <input type="text" id="message-input" placeholder="Type a message..." required>
+                    <button id="send-button">Send</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="modal-backdrop" style="display:none;">
+        <div id="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body">
+                </div>
+            <button id="modal-submit-button"></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
